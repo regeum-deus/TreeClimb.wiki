@@ -2,7 +2,8 @@
 
 ***
 ## branches and the root
-syntax: branch [name] [condition] [inheritant]
+`syntax: branch [name] [condition] [inheritant]`
+
 Imagine your code is a tree and the interpreter just climbs up the tree eating fruits. The branch command is well, the branches of the tree
 
 ```
