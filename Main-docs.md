@@ -89,19 +89,42 @@ trunk [trunk type] [input] [inheritant]
 #### oak
 ```
 trunk oak hello_world! inheritant
+
 ~prints 'hello world!'
 ```
+underscores are used instead of spaces
 oak basically just prints the input
 oak does not push to output
 #### birch
+```
+trunk birch name? inheritant
+
+~takes some input and pushes it to output
+```
 birch prints the input and takes
 console input and pushes it to
 the output
 #### spruce
+```
+trunk spruce _ inheritant
+
+~just waits until the user presses enter
+```
 takes input but does not use it
 good for a pause
 #### null
+```
+trunk null hello_world inheritant
+
+~pushes 'hello_world' directly to output
+```
 just spits whatever is in it directly to output
 #### flush
+```
+trunk flush _ inheritant
+
+~clears output
+```
+
 clears output
 can be replaced by `trunk spruce !input! [inheritant]`
