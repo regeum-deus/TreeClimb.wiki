@@ -132,3 +132,22 @@ section
 
 clears output
 can be replaced by `trunk spruce !input! [inheritant]`
+
+#### acacia
+```
+trunk acacia 1000 inheritant
+
+~waits for 1 second
+```
+
+waits for [input] milliseconds
+
+#### jungle
+```
+trunk jungle 0_10 inheritant
+
+~random between 0 and ten is added to output
+```
+
+this one just adds a random number to output
+you write the range as `min_max` as the input
