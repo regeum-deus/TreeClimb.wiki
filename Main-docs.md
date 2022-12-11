@@ -86,6 +86,10 @@ trunk [trunk type] [input] [inheritant]
 
 ### trunk types
 #### oak
+```
+trunk oak hello_world! inheritant
+~prints 'hello world!'
+```
 oak basically just prints the input
 oak does not push to output
 #### birch
@@ -99,3 +103,4 @@ good for a pause
 just spits whatever is in it directly to output
 #### flush
 clears output
+can be replaced by `trunk spruce !input! [inheritant]`
