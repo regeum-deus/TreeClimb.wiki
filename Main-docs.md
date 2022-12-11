@@ -4,11 +4,11 @@
 ## branches and the root
 Imagine your code is a tree and the interpreter just climbs up the tree eating fruits. The branch command is well, the branches of the tree
 
-`
+```
 branch root root
 
 end root
-`
+```
 
 root is the branch that your code starts climbing from
 without the branch command, the interpreter can't really
