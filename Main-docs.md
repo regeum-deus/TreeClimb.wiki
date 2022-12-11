@@ -2,6 +2,7 @@
 
 ***
 ## branches and the root
+syntax: branch [name] [condition] [inheritant]
 Imagine your code is a tree and the interpreter just climbs up the tree eating fruits. The branch command is well, the branches of the tree
 
 ```
@@ -73,3 +74,22 @@ to 'l' and inherits from root
 the line `branch br l root` creates a branch
 that is named br, checks if the output is 'l'
 and inherits from root
+
+***
+## trunks
+
+a trunk in treeclimb is essentially a command
+the syntax for a trunk is as follows:
+```
+trunk [trunk type] [input] [inheritant]
+```
+
+### trunk types
+#### oak
+oak basically just prints the input
+oak does not push to output
+#### birch
+birch prints the input and takes
+console input and pushes it to
+the output
+#### spruce
