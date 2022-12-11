@@ -58,3 +58,18 @@ root
 
 all commands in treeclimb inherit from a branch
 typically this will be the ending statement
+
+```
+branch root root
+
+trunk null l root
+branch br l root
+
+end root
+```
+the line `trunk null l root` sets the output
+to 'l' and inherits from root
+
+the line `branch br l root` creates a branch
+that is named br, checks if the output is 'l'
+and inherits from root
