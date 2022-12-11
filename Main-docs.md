@@ -121,10 +121,14 @@ trunk null hello_world inheritant
 just spits whatever is in it directly to output
 #### flush
 ```
-trunk flush _ inheritant
+trunk flush !input! inheritant
 
 ~clears output
 ```
+
+note the argument for flush HAS TO BE !input!
+I will get into why in the special arguments
+section
 
 clears output
 can be replaced by `trunk spruce !input! [inheritant]`
