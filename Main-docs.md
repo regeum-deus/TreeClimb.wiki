@@ -93,3 +93,9 @@ birch prints the input and takes
 console input and pushes it to
 the output
 #### spruce
+takes input but does not use it
+good for a pause
+#### null
+just spits whatever is in it directly to output
+#### flush
+clears output
