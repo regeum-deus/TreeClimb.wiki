@@ -20,4 +20,41 @@ the branch root and makes it inherit from root (itself)
 the `end` command basically ends the branch it is in
 `end root` just ends the root branch
 
+branches can also take conditions
+```
+branch root root
+
+trunk birch type_out_please root
+
+branch isout out root
+
+trunk flush !input! isout
+
+end isout
+
+trunk oak !input! root
+
+end root
+```
+dont worry about the `trunk` statements for now.
+all you need to know is that 
+
+`trunk birch type_out_please root` takes input
+and 
+
+`trunk flush !input! isout` clears the
+output if you typed 'out' and
+
+`trunk oak !input! root` just prints the
+output.
+
+the line `branch isout out root` creates
+a branch named 'isout' and checks if
+the output is equal to out and inherits
+root
+
 ***
+## inheritance
+
+all commands in treeclimb inherit from a branch
+typically this will be the ending statement
