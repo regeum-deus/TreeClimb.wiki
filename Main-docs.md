@@ -151,3 +151,10 @@ trunk jungle 0_10 inheritant
 
 this one just adds a random number to output
 you write the range as `min_max` as the input
+***
+## the output
+***
+the output is basically where all the trunks
+dump there output and what the branches read
+from. Manipulating the output is pretty
+important
